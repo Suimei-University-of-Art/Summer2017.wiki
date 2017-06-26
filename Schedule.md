@@ -1,6 +1,6 @@
 ||Start Time|End Time|Duration|
 |:-:|:-:|:-:|:-:|
-|[Warmup Round](https://contest.yandex.ru/contest/4628)|1 July 2017, 10:00|2 July 2017, 10:00|02:30|
+|[Warmup Round](https://contest.yandex.ru/contest/4628)|1 July 2017, 10:00|2 July 2017, 10:00|02:30 (virtual)|
 |Round 1||||
 |Round 2||||
 |Round 3||||
