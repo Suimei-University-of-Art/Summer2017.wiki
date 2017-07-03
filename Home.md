@@ -1,5 +1,5 @@
 Welcome to the Summer2017 wiki!
 
-## [Schedule](../Schedule)
+## [Schedule](wiki/Schedule)
 
-## [Editorial](../Editorial)
+## [Editorial](wiki/Editorial)
