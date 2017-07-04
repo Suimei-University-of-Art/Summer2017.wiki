@@ -4,4 +4,4 @@ Welcome to the Summer2017 wiki!
 
 ## [Editorial](wiki/Editorial)
 
-## [Upsolving](https://contest.yandex.ru/contest/4695)
+## [Upsolving](https://contest.yandex.com/contest/4695)
